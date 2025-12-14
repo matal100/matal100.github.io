@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neha</title>
+    <style>
+        /* Grundlegendes Styling */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #00c6ff, #0072ff);
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 0.2em;
+            animation: glow 2s infinite alternate;
+        }
+
+        p {
+            font-size: 1.2em;
+            margin-bottom: 2em;
+            max-width: 600px;
+        }
+
+        a.button {
+            padding: 12px 24px;
+            background-color: #ff4081;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        a.button:hover {
+            background-color: #e73370;
+            transform: scale(1.1);
+        }
+
+        img {
+            width: 300px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: scale(1.05) rotate(2deg);
+        }
+
+        /* Animation für Überschrift */
+        @keyframes glow {
+            0% {
+                text-shadow: 0 0 5px #fff, 0 0 10px #ff4081, 0 0 20px #ff4081;
+            }
+            100% {
+                text-shadow: 0 0 20px #fff, 0 0 30px #ff4081, 0 0 40px #ff4081;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Neha – Kleine Meister des Eises</h1>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Emperor_Penguin_Manchot_empereur.jpg" alt="Pinguin">
+    <p>Pinguine sind flugunfähige Vögel, die perfekt an das Leben im kalten Wasser angepasst sind. Sie können hervorragend schwimmen, watscheln auf dem Eis und bilden enge soziale Gruppen. Wusstest du, dass einige Pinguinarten monogam sind und ihre Partner jedes Jahr wiederfinden?</p>
+    <a href="https://de.wikipedia.org/wiki/Pinguin" class="button" target="_blank">Mehr erfahren</a>
+</body>
+</html>
